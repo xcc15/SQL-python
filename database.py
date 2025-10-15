@@ -33,7 +33,7 @@ def delete_user(user_id):
     
 create_table()
 
-st.title("Simple User Management App by Jeca🧑‍💻")
+st.title("Dominic Lumibao User Management eyy")
 
 menu = ["Add User", "View Users", "Delete User"]
 choice = st.sidebar.selectbox("Menu", menu)
@@ -84,4 +84,5 @@ elif choice == "Delete User":
             st.rerun()
 
     else:
+
         st.info("The user table is currently empty.")
